@@ -1,0 +1,13 @@
+[Unit]
+Description=o11pro Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root
+ExecStart=/root/o11pro -p 1337 -user admin -password p@ssw0rds! -keep=false -v 3
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
